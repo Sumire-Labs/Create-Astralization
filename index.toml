@@ -662,11 +662,11 @@ hash = "ad97269379f0f8adccf04fd2e9f67dbe96cf7517b90b5dff06a0664b0ec30461"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aandesite_ager.snbt"
-hash = "867d8476e42d0350934fa08f1a811a88007be68a2d2859c34a02ea80a6cee92b"
+hash = "e5235f173f5b49ff9128c9c41dfc7e9b71976c03e85f2e8b96457ce778eb2235"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bplastic7_ager.snbt"
-hash = "6f684e801e33787755521816b2fe09223d4dfb99d3a98bf335015567ee2bca22"
+hash = "22f9e0262ca0a231810b3844284f8252b32f985c32eeeaef12dc9a2640b145b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cspace_racer.snbt"
@@ -678,11 +678,11 @@ hash = "9675452e9cd402270a1ded8f4cd9ebc242125a47784f6b278ca3bc7aa80acb1d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ebrass_7ager.snbt"
-hash = "48ff9087d0672323c223ebcfb89ef5f913af7b0ce0c5b5f90e24fe51fb04bb7d"
+hash = "15b681b8fa6f24342a696a1a7b5be1b2ca0aae5291d0a05b65dcaecfa5f6e776"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "3e293b139126f3a733a9af07d59f68803a7fb0e285d853a53d977fc6e23d7d69"
+hash = "25479efdd18d4ba6b076d10c2015b133abccbbbbe52e24fef735aa8044a1e45f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
