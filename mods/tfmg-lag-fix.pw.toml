@@ -1,13 +1,13 @@
-name = "Create: The Factory Must Grow Lag Fix (TFMG)"
-filename = "tfmg-lag-fix-1.0.0-forge-1.20.1.jar"
+name = "TFMG Optimizer (Create: The Factory Must Grow Optimizer)"
+filename = "tfmg_patch.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "15f746b213b8e347a25d30410528357e14898311"
+hash = "6dbe5aa3f5f934b4be22904c905d9a5357f96acb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7592489
+file-id = 8007822
 project-id = 1456944

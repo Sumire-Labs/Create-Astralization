@@ -1,13 +1,13 @@
 name = "RightClickHarvest Supplementaries Compat"
-filename = "rch-supplementaries-compat-forge-1.0.0.jar"
+filename = "rch-supplementaries-compat-forge-1.0.1+1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "bf036aa56d7db98224ff639ba66ddb66819a93d8"
+hash = "6d265497910b4b49c30c55a48cd446721c1acbd5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5436019
+file-id = 8226152
 project-id = 1038427

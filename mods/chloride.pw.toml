@@ -1,13 +1,13 @@
-name = "Chloride (Embeddium++/Sodium++)"
-filename = "chloride-FORGE-mc1.20.1-v1.7.5.jar"
+name = "(Sodium) Chloride"
+filename = "chloride-FORGE-mc1.20.1-v2.0.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b5f658b9328cda4b03080fa0164cf26be23a3e75"
+hash = "65e3eb407d27365b093ed397a953b7e75fa4f7bf"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7378010
+file-id = 10155673
 project-id = 931925

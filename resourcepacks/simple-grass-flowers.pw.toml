@@ -1,13 +1,13 @@
 name = "Simple Grass Flowers"
-filename = "Simple Grass Flowers v1.9.6.zip"
+filename = "Simple Grass Flowers v2.0.0.zip"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0c94482b3b271f110c79b9f29257376f43adc0bb"
+hash = "afb56cfc90e663526352f7bd75a3c733178fca45"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7195174
+file-id = 8514351
 project-id = 551206

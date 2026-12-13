@@ -1,13 +1,13 @@
 name = "Ad Astra Cargo Rocket [Unofficial]  by SHB2"
-filename = "ad-astra-cargo-rocket-unofficial-forge-1.20.1-1.2.2.jar"
+filename = "ad-astra-cargo-rocket-unofficial-forge-1.20.1-1.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a98d3ca70e8ffb830bae4ffdd0cc6406b3fec400"
+hash = "69b4c231a5fa4ee5a5d2ee31889ffee5a4943f0a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8221765
+file-id = 8287186
 project-id = 1566741

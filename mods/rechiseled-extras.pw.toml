@@ -1,13 +1,13 @@
 name = "Rechiseled Extras"
-filename = "rechiseled_extras-1.0.1.jar"
+filename = "rechiseled_extras-1.0.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7361fe650feccd4ec20337e03e663c10bddb3d26"
+hash = "1e609e64ba7809fbff663894ca42ba4d9dd64997"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7683889
+file-id = 8201825
 project-id = 1471604

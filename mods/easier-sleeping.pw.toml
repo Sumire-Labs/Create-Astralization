@@ -1,13 +1,13 @@
 name = "Easier Sleeping"
-filename = "EasierSleeping-1.20.1-2.1.3.jar"
+filename = "EasierSleeping-1.20.1-2.1.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6c1a71fc31882666909a8c3341cbd05e133a89b5"
+hash = "6319aa8c3e587b657d2b481fbae1ac62186649c4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 4628693
+file-id = 9122751
 project-id = 388364

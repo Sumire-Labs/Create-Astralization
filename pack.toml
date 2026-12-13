@@ -1,13 +1,13 @@
 name = "Create-Astralization"
 author = "gha"
-version = "1.0.3"
+version = "1.0.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "07f460170d7ee851ca45d31bfa0439122015ab5825b6f6a206c5c24013bd37fb"
+hash = "c2468588bf1d959d3206f6eea722403a76926f2c03382e8d77fc9a77257a91b3"
 
 [versions]
-forge = "47.4.10"
+forge = "47.4.28"
 minecraft = "1.20.1"

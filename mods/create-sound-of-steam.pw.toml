@@ -1,13 +1,13 @@
 name = "Create: Sound of Steam"
-filename = "pipeorgans-0.8.2+1.20.1.jar"
+filename = "pipeorgans-0.9.1+1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "de66515d355f60452ac1fede6e3e2d52eac6da51"
+hash = "b693932715a8e944c51a1785bb9acccabd64130f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7315831
+file-id = 8252002
 project-id = 1196142

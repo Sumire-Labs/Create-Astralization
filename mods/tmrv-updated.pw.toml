@@ -1,0 +1,13 @@
+name = "TMRV Updated"
+filename = "toomanyrecipeviewers-0.9.4-mc.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "55ed018488772e208b1f0406ce883a50d8ae5eca"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9600340
+project-id = 1727144

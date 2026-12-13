@@ -1,13 +1,13 @@
 name = "Create: Fast SchematicCannon"
-filename = "CreateFastSchematicCannon-1.4.1-6.0.x-forge-1.20.1.jar"
+filename = "CreateFastSchematicCannon-2.6.3-6.0.x-forge-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1d756768cb93ede4b523f44639e9347be86cf514"
+hash = "756aa5095742fc82560c90af8ff9231517031083"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7666264
+file-id = 9882714
 project-id = 1352204
