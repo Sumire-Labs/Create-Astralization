@@ -1039,7 +1039,7 @@
 		{
 			dependencies: ["7203FAAA77F2E8E6"]
 			description: ["&3提示されている全てのアイテムを入手することでクエストを達成できます。"]
-			icon: "create_enchantment_industry:enchanting_guide"
+			icon: "create_enchantment_industry:blazes_enchanting_handbook"
 			id: "6DE64BEE033703FB"
 			rewards: [{
 				count: 16
@@ -1050,7 +1050,7 @@
 			tasks: [
 				{
 					id: "5476F26FB8E64B74"
-					item: "create_enchantment_industry:disenchanter"
+					item: "create_enchantment_industry:grindstone_drain"
 					type: "item"
 				}
 				{
@@ -1060,7 +1060,7 @@
 				}
 				{
 					id: "054F13C2AC536EDD"
-					item: "create_enchantment_industry:enchanting_guide"
+					item: "create_enchantment_industry:blazes_enchanting_handbook"
 					type: "item"
 				}
 			]

@@ -9,7 +9,11 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["&7&oクエストの説明文はまだ未完成です！雰囲気で楽しんでね！&r"]
+			description: [
+				"&7&oクエストの説明文はまだ未完成です！雰囲気で楽しんでね！&r"
+				""
+				"&3チェックマークをクリックすることでクエストを達成できます。&r"
+			]
 			id: "6E393DF46F1B8A0A"
 			rewards: [
 				{
@@ -435,6 +439,8 @@
 				"{image:ftbquests:textures/shapes/gear/outline.png width:16 height:16 align:left}"
 				"歯車 - &dチャプターゴール"
 				"&o&7 このクエストは主にチャプターの最後に位置しており、達成することで次のチャプターに進むことができます。"
+				""
+				"&3チェックマークをクリックすることでクエストを達成できます。&r"
 			]
 			icon: "ftbquests:book"
 			id: "76BA01AFF6390D4B"

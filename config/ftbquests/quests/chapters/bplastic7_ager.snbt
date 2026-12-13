@@ -303,7 +303,7 @@
 				}
 				{
 					id: "27C03323DF638DC0"
-					item: "createnuclear:reactor_input"
+					item: "createnuclear:reactor_rod_input"
 					type: "item"
 				}
 				{
@@ -324,6 +324,11 @@
 				{
 					id: "62AEBA2BCA3842D3"
 					item: "createnuclear:reactor_blueprint_item"
+					type: "item"
+				}
+				{
+					id: "799B99E1CE83296C"
+					item: "createnuclear:reactor_fluid_input"
 					type: "item"
 				}
 			]
